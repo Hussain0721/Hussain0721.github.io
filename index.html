@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
-<title>Hussain F — RFID Engineer | AWS &amp; DevOps</title>
-<meta name="description" content="Portfolio of Hussain F, RFID Engineer in Chennai with completed AWS & DevOps training, seeking Cloud Support or Junior DevOps opportunities.">
+<title>Hussain F — RFID Engineer | Azure VMs, AWS &amp; DevOps</title>
+<meta name="description" content="Portfolio of Hussain F, RFID Engineer in Chennai on contract with BCL Company for client NEC’s NLDS project, working across Azure Virtual Machines and on-premises RFID infrastructure, with completed AWS & DevOps training and a completed CI/CD & monitoring project.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -16,7 +16,7 @@
   --bg:#eef2f5; --bg2:#e3eaef; --surface:#ffffff; --surface2:#f7f9fb;
   --ink:#101a24; --muted:#526272; --line:#cfdae2;
   --accent:#d95d0f; --accent-ink:#ffffff; --teal:#0b7285; --teal-soft:#dff2f4;
-  --amber-soft:#fdeadd; --shadow:0 24px 60px rgba(16,26,36,.14);
+  --amber-soft:#fdeadd; --green:#147a4d; --green-soft:#dff3e8; --shadow:0 24px 60px rgba(16,26,36,.14);
   --radius:22px;
 }
 @media (prefers-color-scheme:dark){
@@ -24,6 +24,7 @@
     --bg:#0b1118; --bg2:#0e1620; --surface:#141e29; --surface2:#101922;
     --ink:#eef3f7; --muted:#a7b6c4; --line:#2a3a49;
     --accent:#f0782a; --teal:#3ec6d8; --teal-soft:#12303a; --amber-soft:#3a2415;
+    --green:#4ade9e; --green-soft:#123528;
     --shadow:0 24px 60px rgba(0,0,0,.45);
   }
 }
@@ -125,6 +126,7 @@ section{padding:clamp(52px,8vw,92px) 0;scroll-margin-top:64px}
 .card .when{font-family:"IBM Plex Mono",monospace;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600}
 .card h3{font-size:1.65rem;margin:10px 0 4px;letter-spacing:-.02em;line-height:1.15}
 .card .org{font-weight:800;color:var(--teal);margin:0 0 18px}
+.card .org span{display:block;color:var(--muted);font-size:.96rem;margin-top:3px}
 .card ul{margin:0;padding:0;list-style:none;display:grid;gap:13px}
 .card li{position:relative;padding-left:26px;color:var(--muted)}
 .card li::before{content:"";position:absolute;left:2px;top:.52em;width:9px;height:9px;border-radius:3px;background:var(--accent)}
@@ -149,6 +151,28 @@ section{padding:clamp(52px,8vw,92px) 0;scroll-margin-top:64px}
 .proj .plan{border-top:1px solid var(--line);padding-top:18px}
 .proj .plan span{font-size:.8rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .proj .chips{margin-top:12px}
+.proj-featured{grid-column:1/-1;border-style:solid;border-color:color-mix(in srgb,var(--green) 55%,var(--line));box-shadow:var(--shadow)}
+.proj-upcoming{grid-column:1/-1}
+.proj-tag.done{background:var(--green-soft)}
+.proj-tag.done i{background:var(--green)}
+.proj-head{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap}
+.proj-head>div{max-width:46rem}
+.proj-head p{margin-bottom:0}
+.repo-btn{display:inline-flex;align-items:center;gap:9px;min-height:50px;padding:12px 20px;border-radius:14px;background:var(--ink);color:var(--bg);font-weight:800;text-decoration:none;flex:none;transition:transform .18s ease}
+.repo-btn:hover{transform:translateY(-2px)}
+.flow-block{border-top:1px solid var(--line);padding-top:20px;margin-top:24px}
+.flow-label{font-size:.8rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:14px}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;list-style:none;margin:0;padding:0}
+.flow li{display:flex;align-items:stretch;gap:8px;flex:1 1 138px}
+.flow li:last-child{flex-grow:1.15}
+.flow-step{flex:1;background:var(--surface2);border:1px solid var(--line);border-radius:16px;padding:14px 15px}
+.flow-step .step-no{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:600;letter-spacing:.12em;color:var(--teal);display:block;margin-bottom:6px}
+.flow-step strong{display:block;line-height:1.3;font-size:.98rem}
+.flow-step span{color:var(--muted);font-size:.86rem;line-height:1.4;display:block;margin-top:3px}
+.flow-arrow{align-self:center;color:var(--accent);font-weight:900;font-size:1.1rem;flex:none}
+.flow-monitor .flow-step{background:var(--teal-soft);border-color:color-mix(in srgb,var(--teal) 30%,transparent)}
+.proj-tools{border-top:1px solid var(--line);padding-top:18px;margin-top:24px}
+.proj-tools>span{font-size:.8rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .note{margin-top:22px;color:var(--muted);font-size:.95rem;display:flex;gap:10px;align-items:flex-start}
 .note b{color:var(--ink)}
 
@@ -200,6 +224,12 @@ footer a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
   .nav-links a:not(.nav-cta){display:none}
   .brand small{display:none}
 }
+@media (max-width:640px){
+  .flow{flex-direction:column}
+  .flow li{flex-direction:column;flex:none}
+  .flow-arrow{transform:rotate(90deg);align-self:center}
+  .repo-btn{width:100%}
+}
 @media (max-width:480px){
   .wrap{width:calc(100% - 32px)}
   h1{font-size:3.4rem}
@@ -214,7 +244,7 @@ footer a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
   <div class="wrap nav-in">
     <a class="brand" href="#top" aria-label="Hussain F — home">
       <span class="brand-mark">HF</span>
-      <span>Hussain F<small>RFID · AWS · DevOps</small></span>
+      <span>Hussain F<small>RFID · Azure VM · DevOps</small></span>
     </a>
     <nav class="nav-links" aria-label="Portfolio sections">
       <a href="#about">About</a>
@@ -233,14 +263,15 @@ footer a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
       <div>
         <span class="status"><i></i> Open to Cloud Support &amp; Junior DevOps roles</span>
         <h1>Hussain <span class="thin">F</span></h1>
-        <p class="role">RFID Engineer · AWS &amp; DevOps</p>
-        <p class="lede">RFID Engineer with <strong>1+ year of hands-on experience</strong> in device configuration, software installation, firmware updates and network troubleshooting — now bringing that ground-level problem-solving into <strong>cloud and DevOps</strong>, backed by completed AWS &amp; DevOps training.</p>
+        <p class="role">RFID Engineer · Azure Virtual Machines · AWS &amp; DevOps</p>
+        <p class="lede">RFID Engineer on contract with <strong>BCL Company</strong> for client <strong>NEC</strong>, supporting the <strong>NLDS project (LDB &amp; EIMS)</strong>. My work is split about <strong>50% Azure Virtual Machines</strong> and <strong>50% on-premises RFID infrastructure</strong> — including device configuration, firmware updates and network troubleshooting — backed by completed AWS &amp; DevOps training and a completed CI/CD &amp; monitoring project on AWS.</p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="mailto:frhussain726@gmail.com">✉&nbsp; Email me</a>
+          <a class="btn btn-primary" href="mailto:frhussain726@gmail.com">✉&nbsp; frhussain726@gmail.com</a>
           <a class="btn btn-ghost" href="tel:+919962190788">Call +91 99621 90788</a>
         </div>
         <div class="meta-row">
           <span class="meta">📍 <b>Chennai, Tamil Nadu</b></span>
+          <span class="meta">Client · <b>NEC · NLDS (LDB &amp; EIMS)</b></span>
           <span class="meta">Languages · <b>Tamil / English</b></span>
           <span class="meta">BCA · <b>Completed</b></span>
         </div>
@@ -262,9 +293,9 @@ footer a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
   <div class="stats">
     <div class="wrap stats-grid">
       <div class="stat"><b>1+ year</b><span>RFID engineering experience</span></div>
-      <div class="stat"><b>Sep 2025 – Present</b><span>RFID Engineer, BCL Company</span></div>
-      <div class="stat"><b>AWS &amp; DevOps</b><span>Course completed, certificate received</span></div>
-      <div class="stat"><b>Jan 2027</b><span>1 AWS + 1 DevOps project planned</span></div>
+      <div class="stat"><b>Sep 2025 – Present</b><span>RFID Engineer, BCL Company (Contract) · Client: NEC</span></div>
+      <div class="stat"><b>50% Azure VMs</b><span>50% on-premises RFID infrastructure</span></div>
+      <div class="stat"><b>Completed ✓</b><span>AWS DevOps CI/CD &amp; Monitoring project</span></div>
     </div>
   </div>
 
@@ -273,23 +304,23 @@ footer a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
     <div class="wrap">
       <div class="sec-head reveal">
         <div><span class="sec-no">01 — ABOUT</span><h2>From devices on the ground<br>to infrastructure in the cloud.</h2></div>
-        <p>My day job is keeping connected devices working — configuring them, updating firmware, and tracing network faults until they are fixed. That same discipline is what I am taking into cloud support and DevOps.</p>
+        <p>My current role is split between Azure Virtual Machines and on-premises RFID infrastructure for NEC’s NLDS project. I keep connected devices working — configuring them, updating firmware and tracing network faults — while building AWS and DevOps skills through training and hands-on projects.</p>
       </div>
       <div class="bring reveal">
         <div class="bring-row">
           <span class="num">/01</span>
-          <h3>Hands-on troubleshooting</h3>
-          <p>Device setup, software installation, IP/MAC checks and LAN connectivity troubleshooting — investigating device, software and communication issues until operations run clean.</p>
+          <h3>Azure VMs + on-premises RFID</h3>
+          <p>About 50% of my work is with Azure Virtual Machines and 50% with on-premises RFID infrastructure, supporting NEC’s NLDS project (LDB &amp; EIMS) through BCL Company. Day to day includes device setup, software installation, IP/MAC checks and LAN connectivity troubleshooting.</p>
         </div>
         <div class="bring-row">
           <span class="num">/02</span>
-          <h3>Cloud &amp; DevOps trained</h3>
-          <p>Completed the AWS DevOps course at Greens Technology (Sep–Dec 2026) with hands-on knowledge of Linux, AWS services, CI/CD, Docker, Terraform and Ansible.</p>
+          <h3>AWS &amp; DevOps trained — and proven</h3>
+          <p>My AWS experience comes from training and hands-on project work: I completed the AWS DevOps course at Greens Technology (Sep–Dec 2026), then built a full CI/CD &amp; monitoring project with a GitHub-triggered Jenkins pipeline, Docker build, Ansible deployment to EC2, and Prometheus/Grafana alerting.</p>
         </div>
         <div class="bring-row">
           <span class="num">/03</span>
           <h3>Ready for the next step</h3>
-          <p>Seeking an entry-level opportunity in Cloud Support or Junior DevOps where real-world support experience and fresh cloud skills can work together.</p>
+          <p>Seeking an entry-level opportunity in Cloud Support or Junior DevOps where Azure Virtual Machine experience, on-premises support skills, and AWS/DevOps project work can come together.</p>
         </div>
       </div>
     </div>
@@ -300,21 +331,21 @@ footer a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
     <div class="wrap">
       <div class="sec-head reveal">
         <div><span class="sec-no">02 — SKILLS</span><h2>What I work with</h2></div>
-        <p>Core strengths across cloud infrastructure, Linux administration, networking, CI/CD, infrastructure as code, automation, containerization, and monitoring &amp; logging.</p>
+        <p>Azure Virtual Machines and on-premises RFID support from my current role, with AWS and DevOps skills built through completed training and hands-on projects — plus Linux, networking, CI/CD, automation, containerization, and monitoring &amp; logging.</p>
       </div>
 
       <div class="tabs" role="tablist" aria-label="Skill categories">
-        <button class="tab" role="tab" id="tab-cloud" aria-controls="panel-cloud" aria-selected="true">☁ Cloud / AWS</button>
+        <button class="tab" role="tab" id="tab-cloud" aria-controls="panel-cloud" aria-selected="true">☁ Azure VM &amp; AWS</button>
         <button class="tab" role="tab" id="tab-devops" aria-controls="panel-devops" aria-selected="false" tabindex="-1">⚙ DevOps &amp; Automation</button>
         <button class="tab" role="tab" id="tab-linux" aria-controls="panel-linux" aria-selected="false" tabindex="-1">🐧 Linux &amp; Networking</button>
         <button class="tab" role="tab" id="tab-monitoring" aria-controls="panel-monitoring" aria-selected="false" tabindex="-1">📈 Monitoring</button>
       </div>
 
       <div class="skill-panel" role="tabpanel" id="panel-cloud" aria-labelledby="tab-cloud">
-        <h3>Cloud Computing — AWS first</h3>
-        <p>AWS, Microsoft Azure and Google Cloud Platform fundamentals: compute, cloud storage, networking, IAM and access control, databases, serverless, load balancing, auto scaling, monitoring and cloud security.</p>
+        <h3>Azure Virtual Machines at work · AWS by training &amp; projects</h3>
+        <p>In my current role, the Azure side is specifically Azure Virtual Machines, alongside on-premises RFID infrastructure. My AWS knowledge comes from completed AWS DevOps training and hands-on projects, covering compute, storage, networking, IAM and access control, databases, serverless, load balancing, auto scaling, monitoring and cloud security.</p>
         <div class="chips">
-          <span class="chip hot">EC2</span><span class="chip hot">VPC</span><span class="chip hot">S3</span><span class="chip hot">IAM</span>
+          <span class="chip hot">Azure Virtual Machines</span><span class="chip hot">On-premises RFID Infrastructure</span><span class="chip hot">EC2</span><span class="chip hot">VPC</span><span class="chip hot">S3</span><span class="chip hot">IAM</span>
           <span class="chip">Subnets &amp; Route Tables</span><span class="chip">Security Groups</span><span class="chip">Internet Gateway</span>
           <span class="chip">EBS</span><span class="chip">EFS</span><span class="chip">RDS</span><span class="chip">DynamoDB</span>
           <span class="chip">Lambda</span><span class="chip">Auto Scaling</span><span class="chip">Route 53</span>
@@ -366,12 +397,13 @@ footer a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
         <article class="card reveal">
           <span class="when">Sep 2025 — Present</span>
           <h3>RFID Engineer</h3>
-          <p class="org">BCL Company</p>
+          <p class="org">BCL Company (Contract)<span>Client: NEC · Project: NLDS (LDB &amp; EIMS)</span></p>
           <ul>
+            <li><strong>50% Azure Virtual Machines / 50% on-premises RFID infrastructure</strong> — split role supporting NEC’s NLDS project across LDB and EIMS.</li>
+            <li><strong>Azure Virtual Machines</strong> — Azure-side work focused specifically on Virtual Machines.</li>
             <li><strong>Configured and supported RFID devices</strong> — device setup, software installation and configuration updates.</li>
             <li><strong>Network troubleshooting</strong> — checked IP and MAC address details and resolved LAN / network connectivity issues.</li>
-            <li><strong>Monitored device agents and application status</strong>, investigating device, software and communication issues.</li>
-            <li><strong>Updated device firmware</strong>, maintained configuration settings and supported operational issue resolution.</li>
+            <li><strong>Monitored device agents and application status</strong>, updated firmware and maintained configuration settings to support operational issue resolution.</li>
           </ul>
         </article>
         <article class="card cert-card reveal">
@@ -392,14 +424,58 @@ footer a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
   <section id="projects" class="projects-sec">
     <div class="wrap">
       <div class="sec-head reveal">
-        <div><span class="sec-no">04 — PROJECTS</span><h2>Coming in January 2027</h2></div>
-        <p>Two hands-on projects are planned for next month — one AWS, one DevOps. They are in progress, not completed yet, and full details will be added here once they are done.</p>
+        <div><span class="sec-no">04 — PROJECTS</span><h2>Built, deployed,<br>monitored.</h2></div>
+        <p>One DevOps project completed end to end — automated build, deployment and monitoring on AWS. A separate AWS project follows in January 2027.</p>
       </div>
       <div class="proj-grid">
-        <article class="proj reveal">
+        <article class="proj proj-featured reveal">
+          <div class="proj-head">
+            <div>
+              <span class="proj-tag done"><i></i> Completed ✓</span>
+              <h3>AWS DevOps CI/CD &amp; Monitoring Project</h3>
+              <p>An end-to-end DevOps pipeline on AWS EC2: every GitHub push automatically triggers a Jenkins build, the website is containerised with Docker and deployed with Ansible, and the whole setup is monitored with Prometheus and Grafana — with email alerts when CPU crosses 80%.</p>
+            </div>
+            <a class="repo-btn" href="https://github.com/Hussain0721/devops-project" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+          </div>
+
+          <div class="flow-block">
+            <span class="flow-label">CI/CD flow — code to live website</span>
+            <ol class="flow">
+              <li><div class="flow-step"><span class="step-no">STEP 01</span><strong>GitHub push</strong><span>Code pushed to the repository</span></div><span class="flow-arrow" aria-hidden="true">→</span></li>
+              <li><div class="flow-step"><span class="step-no">STEP 02</span><strong>Webhook</strong><span>GitHub webhook triggers Jenkins automatically</span></div><span class="flow-arrow" aria-hidden="true">→</span></li>
+              <li><div class="flow-step"><span class="step-no">STEP 03</span><strong>Jenkins controller</strong><span>Pipeline starts on the controller</span></div><span class="flow-arrow" aria-hidden="true">→</span></li>
+              <li><div class="flow-step"><span class="step-no">STEP 04</span><strong>Jenkins agent</strong><span>Agent builds the Docker image</span></div><span class="flow-arrow" aria-hidden="true">→</span></li>
+              <li><div class="flow-step"><span class="step-no">STEP 05</span><strong>Ansible deploy</strong><span>Ansible deploys the website</span></div><span class="flow-arrow" aria-hidden="true">→</span></li>
+              <li><div class="flow-step"><span class="step-no">STEP 06</span><strong>Nginx on AWS EC2</strong><span>Live website served by Nginx</span></div></li>
+            </ol>
+          </div>
+
+          <div class="flow-block">
+            <span class="flow-label">Monitoring flow — metrics to alert</span>
+            <ol class="flow flow-monitor">
+              <li><div class="flow-step"><span class="step-no">STEP 01</span><strong>Node Exporter</strong><span>Collects server metrics</span></div><span class="flow-arrow" aria-hidden="true">→</span></li>
+              <li><div class="flow-step"><span class="step-no">STEP 02</span><strong>Prometheus</strong><span>Scrapes and stores metrics</span></div><span class="flow-arrow" aria-hidden="true">→</span></li>
+              <li><div class="flow-step"><span class="step-no">STEP 03</span><strong>Grafana dashboard</strong><span>Visualises server health</span></div><span class="flow-arrow" aria-hidden="true">→</span></li>
+              <li><div class="flow-step"><span class="step-no">STEP 04</span><strong>CPU alert &gt; 80%</strong><span>Alert fires on high CPU usage</span></div><span class="flow-arrow" aria-hidden="true">→</span></li>
+              <li><div class="flow-step"><span class="step-no">STEP 05</span><strong>Gmail notification</strong><span>Alert delivered by email</span></div></li>
+            </ol>
+          </div>
+
+          <div class="proj-tools">
+            <span>Tools used</span>
+            <div class="chips">
+              <span class="chip hot">GitHub</span><span class="chip hot">Jenkins</span><span class="chip hot">Docker</span>
+              <span class="chip hot">Ansible</span><span class="chip hot">Nginx</span><span class="chip hot">AWS EC2</span>
+              <span class="chip">Prometheus</span><span class="chip">Node Exporter</span><span class="chip">Grafana</span>
+              <span class="chip">Gmail Alerts</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj proj-upcoming reveal">
           <span class="proj-tag"><i></i> Upcoming · Jan 2027</span>
           <h3>AWS Project</h3>
-          <p>A hands-on AWS build to put the course learning into practice — designing and deploying cloud infrastructure end to end.</p>
+          <p>Next up: a separate hands-on AWS build — designing and deploying cloud infrastructure end to end. Details will be added here once it is completed.</p>
           <div class="plan">
             <span>Planned focus</span>
             <div class="chips">
@@ -407,19 +483,7 @@ footer a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
             </div>
           </div>
         </article>
-        <article class="proj reveal">
-          <span class="proj-tag"><i></i> Upcoming · Jan 2027</span>
-          <h3>DevOps Project</h3>
-          <p>A hands-on DevOps build to practise the delivery pipeline — from code commit through automated build and deployment.</p>
-          <div class="plan">
-            <span>Planned focus</span>
-            <div class="chips">
-              <span class="chip">GitHub</span><span class="chip">Jenkins</span><span class="chip">Docker</span><span class="chip">Terraform</span><span class="chip">Ansible</span>
-            </div>
-          </div>
-        </article>
       </div>
-      <p class="note"><span aria-hidden="true">📌</span><span><b>Honest status:</b> both projects are planned for January 2027 and are not completed yet. This section will be updated with architecture details and links after completion.</span></p>
     </div>
   </section>
 
